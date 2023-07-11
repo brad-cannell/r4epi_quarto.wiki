@@ -1,0 +1,29 @@
+# =============================================================================
+# R4Epi wiki
+# 2022-12-25
+#
+# These are not tasks. Tasks go in GitHub. These are notes on using R, RStudio,
+# Quartro, ect. for building the wiki.
+# =============================================================================
+
+Link to R4Epi GitHub: https://github.com/brad-cannell/r4epi
+Link to wiki: https://github.com/brad-cannell/r4epi/wiki
+Link to task list: https://github.com/orgs/brad-cannell/projects/3/views/4
+Link to Quarto documentation: https://quarto.org/
+
+
+Using Quarto documents to build these pages:
+--------------------------------------------
+* Link to GitHub issue with explanation: https://github.com/brad-cannell/r4epi/issues/82
+* Link to GitHub Flavored Markdown (GFM) documentation:https://quarto.org/docs/output-formats/gfm.html
+* Make it and click Render.
+
+
+Using font awesome:
+-------------------
+
+Link to font awesome: https://fontawesome.com/
+
+<img src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.x/svgs/solid/crown.svg" width="50" height="50">
+
+<p class="under-construction"> `r fontawesome::fa("hammer", fill = "#000000", height="1em")` This chapter is still under heavy development and may still undergo significant changes.</p>
